@@ -9,9 +9,8 @@
 <img src="assets/brasao_ufpb_2025.png" height="20"/> Currently pursuing a Master's degree in Computer Science (PPGI) with a focus on Artificial Intelligence.
 
 ---
-
 ## **Languages and Tools:**
-<br><br/>
+
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
